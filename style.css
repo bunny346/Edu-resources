@@ -1,7 +1,7 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f9f9f9;
-  margin: 20px;
+  background: #f9f9f9;
+  padding: 20px;
 }
 
 h1 {
@@ -9,7 +9,7 @@ h1 {
 }
 
 ul {
-  list-style-type: square;
+  list-style: square;
 }
 
 a {
@@ -18,5 +18,5 @@ a {
 }
 
 a:hover {
-  text-decoration: underline;
+  color: #e74c3c;
 }
